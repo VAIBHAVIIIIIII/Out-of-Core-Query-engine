@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232">
+<style>text{font:27px monospace;fill:#111012}@media(prefers-reduced-motion:no-preference){.loop{animation:run 3s linear infinite}.icon{animation:bob 2s ease-in-out infinite alternate}@keyframes run{to{stroke-dashoffset:-400}}@keyframes bob{to{transform:translateY(-19px) rotate(6deg)}}}</style>
+<rect width="1120" height="232" fill="#fffcf6"/><text x="45" y="52">02 / what fits in 64 MB?</text><text x="42" y="144" style="font:italic bold 78px Georgia,serif">Query Engine</text><text x="46" y="200" style="fill:#1933f9">rust / disk-backed operators</text>
+<path class="loop" d="M715 196C817 207 828 121 782 141S835 264 1118 155" stroke-dasharray="80 20" stroke-width="5" stroke="#1933f9" fill="none"/>
+<g transform="translate(944 109)"><g class="icon" stroke="#181818" stroke-linejoin="round" stroke-width="5" fill="#fffcf6"><path d="M-61-40v86c0 30 122 30 122 0v-86M-61-40a61 21 0 1 1 122 0 61 21 0 1 1-122 0M-61 2c0 30 122 30 122 0"/></g></g></svg>
