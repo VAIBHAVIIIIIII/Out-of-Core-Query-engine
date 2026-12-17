@@ -1,6 +1,6 @@
-# Out-of-Core Query Execution Engine
+<a href="https://github.com/VAIBHAVIIIIIII"><img src="sketch.svg" width="100%" alt="Query Engine — what fits in 64 MB? Back to Vaibhavi’s sketchbook"/></a>
 
-<img src="docs/project-banner.svg" alt="Out-of-Core-Query-engine project overview" width="100%"/>
+## Query Engine
 
 A query execution engine in **Rust** that runs relational queries over tables far larger than the RAM it is allowed to use. Every byte of data has to come through a simulated block disk. The engine is graded on two things: the output must be **exactly correct** (checked row by row against SQLite), and it must use as **little disk I/O** as possible under a fixed memory budget (64 MB by default).
 
