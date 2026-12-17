@@ -1,9 +1,18 @@
 # Out-of-Core Query Execution Engine
 
+<img src="docs/project-banner.svg" alt="Out-of-Core-Query-engine project overview" width="100%"/>
+
 A query execution engine in **Rust** that runs relational queries over tables far larger than the RAM it is allowed to use. Every byte of data has to come through a simulated block disk. The engine is graded on two things: the output must be **exactly correct** (checked row by row against SQLite), and it must use as **little disk I/O** as possible under a fixed memory budget (64 MB by default).
 
 > Built for COL362 (Database Management Systems), IIT Delhi, under Prof. Kaustubh Beedkar.
 > **Team project, built with Yuvraj.** The course provided the test harness: the monitor, disk simulator, data generator, query format and CLI/FD setup. The engine in `database/src/` is our work. See [Repository layout](#repository-layout).
+
+**Start here:** [Architecture](#how-it-fits-together) · [Engine internals](#what-we-built) · [Build & benchmark](#build-and-run) · [Attribution and layout](#repository-layout)
+
+| Constraint | Approach | Verification |
+| --- | --- | --- |
+| Fixed memory budget | External merge sort, partitioned hash joins, bounded buffers | Monitor checks query outputs against SQLite |
+| Disk I/O cost | Predicate pushdown, block pruning, buffer pooling | Benchmark script reports correctness and I/O metrics |
 
 ---
 
